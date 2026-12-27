@@ -66,7 +66,7 @@ Aklımıza gelenler: tiyatro ve dans salonu, ahır ve araba kiralama, demirci, �
 
 ## Eşyalar
 
-Odaları dolduran <!-- esya-sayi -->890<!-- /esya-sayi --> eşya hazırlandı. Birkaçı (taslak görüntü):
+Odaları dolduran <!-- esya-sayi -->932<!-- /esya-sayi --> eşya hazırlandı. Birkaçı (taslak görüntü):
 
 ![Eşya örnekleri](docs/gorsel/esya-ornekleri.webp)
 

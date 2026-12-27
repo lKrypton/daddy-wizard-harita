@@ -15,7 +15,7 @@ Sıfırdan bir büyücülük okulu haritası yapıyoruz: göl kıyısında bir �
 <!-- sayilar -->
 - **11 / 11** bölgenin dışı kuruldu
 - **51** iç mekân ilk taslak olarak döşendi
-- **890** eşya hazırlandı
+- **932** eşya hazırlandı
 - **64** parça oyun sistemi yazıldı, haritada henüz çalışmıyor
 - **0 / 11** bölge oyunda onaylandı
 <!-- /sayilar -->
