@@ -1,0 +1,60 @@
+# İçerik
+
+[← Ana sayfa](README.md)
+
+Haritada oyuncuların ne yapacağının kısa listesi. Oyun tarafındaki işlerin bir kısmı hazırlandı ama hiçbiri bu haritada denenmedi.
+
+## Okul hayatı
+
+- **Dört yurt:** Aslan, Porsuk, Yılan, Kartal. Her birinin ortak salonu, yatakhanesi ve banyosu olacak; yurt başına 40 yatak.
+- **Dersler:** iksir, savunma, büyü kuramı, asa talimi, biçim değiştirme, tılsım, bitki, uçuş, yaratık bakımı, tarih, eski yazılar, sayı kuramı, kehanet. Her dersin bir yeri var.
+- **Ders dışı:** kütüphane, kulüp odaları, kupa odası, büyük salonda yemek ve törenler.
+- **Kalabalık:** harita aynı anda 150 kişi düşünülerek kuruluyor.
+
+## Oynanacak yerler
+
+| Ne | Nerede |
+|---|---|
+| Süpürge sporu maçları | Okul sahası, tribünlü |
+| Uçuş dersi ve sekiz halkalı parkur | Saha çevresi |
+| Düello: ders, izleyicili maç, turnuva | Şatodaki kapalı salon ve sahadaki açık alan |
+| İksir yapımı ve malzeme toplama | İksir derslikleri, seralar, bitki bahçesi |
+| Yaratık bakımı | Bakım alanı ve kanatlı yaratık bakım evi |
+| İz sürme ve gece gezisi | Orman |
+| Mektup ve paket | Baykuş postanesi, yol durağı, dağ tüneği |
+| Tutuklama, mahkeme, hapis | Köy karakolu, bakanlık, hapishane adası |
+
+Şatoda ve çevrede **gizli odalar ve geçitler de var**. Yerlerini burada yazmıyoruz, bulması oyunculara kalacak.
+
+## Dükkânlar
+
+- **Köyde:** iki han, iksir dükkânı, aktar, şekerci, terzi, süpürge tamircisi, yaratık malzemecisi, çanta atölyesi, fırın, tohumcu, kitapçı, açık pazar.
+- **Kentte:** han, asacı, cübbe dükkânı, kitapçı, kazan dükkânı, iksir malzemecisi. Birkaç yeri de kendin bulacaksın.
+
+## Tren yolculuğu
+
+Köy ile kent arasında gerçek bir hat var. Trene binilir, tünelden ve deniz üstündeki köprüden geçilir. Yolculuk yaklaşık bir buçuk dakika sürecek, vagonda 24 kişilik yer olacak. Trenin kendisi henüz yapılmadı.
+
+## Boş parseller: buralara ne açalım?
+
+Sonradan açılacak yerler için **60 boş parsel** ayrıldı. Hiçbirinin ne olacağı kesin değil, önerini bekliyoruz.
+
+| Bölge | Dükkân | İşletme | Ev | Büyük mekân | Toplam |
+|---|---|---|---|---|---|
+| Köy | 5 | 2 | 3 | 1 | 11 |
+| Şato çevresi | – | 2 | 1 | 1 | 4 |
+| Köy yolu boyu | 2 | 2 | 4 | – | 8 |
+| Göl kıyısı | 1 | 1 | – | – | 2 |
+| Saha çevresi | 1 | 1 | – | 1 | 3 |
+| Kent | 13 | 8 | 8 | 3 | 32 |
+| **Toplam** | **22** | **16** | **16** | **6** | **60** |
+
+Aklımıza gelenler: tiyatro ve dans salonu, ahır ve araba kiralama, demirci, çay salonu, gar oteli, saatçi, çiçekçi, balık hali.
+
+➡️ [Önerini yaz](https://github.com/lKrypton/daddy-wizard-harita/issues/new/choose)
+
+## Eşyalar
+
+Odaları dolduran 750'den fazla eşya hazırlandı. Birkaçı (taslak görüntü):
+
+![Eşya örnekleri](gorseller/esya-ornekleri.jpg)

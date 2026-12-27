@@ -1,0 +1,38 @@
+name: "Sorun / beğenmediğim"
+description: "Hoşuna gitmeyen, yanlış ya da eksik duran bir şeyi söyle"
+title: "[Sorun] "
+labels: ["sorun"]
+body:
+  - type: dropdown
+    id: bolge
+    attributes:
+      label: "Hangi bölge?"
+      options:
+        - Şato
+        - Göl ve kıyı
+        - Köy
+        - Okul arazisi ve saha
+        - Orman ve dağ geçidi
+        - Kent
+        - Hapishane adası
+        - Tren hattı
+        - Minimap
+        - Genel / emin değilim
+    validations:
+      required: true
+  - type: textarea
+    id: ne
+    attributes:
+      label: "Neyi beğenmedin?"
+      placeholder: "Örnek: Hanın içi çok karanlık duruyor"
+    validations:
+      required: true
+  - type: textarea
+    id: neden
+    attributes:
+      label: "Neden? Nasıl olsa daha iyi olurdu?"
+  - type: textarea
+    id: gorsel
+    attributes:
+      label: "Görsel (varsa)"
+      description: "Hangi kareden söz ettiğini göstermek için resmi buraya sürükle"

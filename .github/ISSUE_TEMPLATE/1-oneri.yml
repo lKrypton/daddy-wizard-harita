@@ -1,0 +1,44 @@
+name: "Öneri: şuraya şunu ekleyelim"
+description: "Yeni bir yer, dükkân, etkinlik ya da ayrıntı öner"
+title: "[Öneri] "
+labels: ["öneri"]
+body:
+  - type: dropdown
+    id: bolge
+    attributes:
+      label: "Hangi bölge?"
+      options:
+        - Şato
+        - Göl ve kıyı
+        - Köy
+        - Okul arazisi ve saha
+        - Orman ve dağ geçidi
+        - Kent
+        - Hapishane adası
+        - Tren hattı
+        - Minimap
+        - Genel / emin değilim
+    validations:
+      required: true
+  - type: input
+    id: mekan
+    attributes:
+      label: "Hangi mekân? (biliyorsan)"
+      placeholder: "Örnek: köy meydanı, büyük salon, boş parsel"
+  - type: textarea
+    id: oneri
+    attributes:
+      label: "Önerin ne?"
+      placeholder: "Örnek: Meydanın köşesine küçük bir çiçekçi ekleyelim"
+    validations:
+      required: true
+  - type: textarea
+    id: neden
+    attributes:
+      label: "Neden iyi olur? Oyuncu orada ne yapar?"
+      placeholder: "Bir iki cümle yeter"
+  - type: textarea
+    id: gorsel
+    attributes:
+      label: "Görsel (varsa)"
+      description: "Resmi bu kutuya sürükleyip bırakabilirsin"
