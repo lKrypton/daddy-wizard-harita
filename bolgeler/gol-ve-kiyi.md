@@ -2,64 +2,69 @@
 
 [← Ana sayfa](../README.md)
 
-<!-- durum -->
-**Dışı:** 🟠 Yapılıyor · **İçi:** — · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
-<!-- /durum -->
+**Dışı:** 🟢 İlk taslak hazır · **İçi:** — · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
 
-Şatonun hemen altındaki göl. Yeni öğrenciler okula ilk gece kayıkla buradan gelir; sonrasında kayık gezisi, piknik ve kıyı sahneleri için kullanılır.
+Şatonun hemen altındaki göl. Yeni öğrenciler okula ilk gece kayıkla buradan gelir. Sonrası kayık gezisi, piknik ve kıyı sahneleri için.
+
+[![Kayıkhane, iskele ve şatonun kayalığı](../docs/gorsel/gol-iskele.webp)](../docs/gorsel/gol-iskele.webp)
+*Kayıkhane, iskele ve şatonun kayalığı, taslak görüntü*
+
+## Burada neler var
+
+- Göl, kıyı çizgisi ve çevredeki yollar
+- Kayıkhane, iskele ve şatoya çıkan taş merdiven
+- Rıhtımda taş döşeme, bayraklar ve ateş çanakları
+
+## Sırada ne var
+
+- Çimenlik ve sazlığın düzenlenmesi
+- Kayıkların suda denenmesi
 
 ## Yakın kroki
 
-![Göl ve kıyı krokisi](../gorseller/kroki-gol-ve-kiyi.jpg)
+![Göl ve kıyı krokisi](../docs/gorsel/kroki-gol-ve-kiyi.webp)
 
-## Burada neler olacak
-
-<!-- mekanlar -->
-| No | Mekân | Ne işe yarayacak | Durum |
+| No | Yer | Ne işe yarayacak | Durum |
 |---|---|---|---|
 | 1 | Göl | Kayık gezisi, ilk gece yolculuğu, su kenarı sahneleri | 🟠 Kuruldu, eşyası eksik |
 | 2 | Göl iskelesi | Kayıkların yanaştığı yer; şatoya taş merdivenle çıkılır | 🟠 Kuruldu, eşyası eksik |
 | 3 | Kayıkhane | Kayık alma ve bırakma, bakım işi | 🟠 Kuruldu, eşyası eksik |
 | 4 | Göl kıyısı çimenliği | Piknik, kulüp buluşması, serbest zaman | ⚪ Sırada |
 | 5 | Sazlık | Su bitkisi toplama ve su yaratığı dersi | ⚪ Sırada |
-<!-- /mekanlar -->
 
-## Güncel taslak görüntüler
+## Önce ve şimdi
 
-Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçü mankenidir: bir insan boyundadır, oyunda olmayacak.
+| Önce | Şimdi |
+|---|---|
+| ![Önce](../docs/gorsel/k/gol-cephe-once.webp) | ![Şimdi](../docs/gorsel/k/gol-cephe.webp) |
 
-![Kayıkhane ve iskele](../gorseller/gol-kayikhane.jpg)
-*Kayıkhane ve iskele*
+Gölden şato. Düz duvarın önüne kayalık, bitki ve yeni kuleler geldi.
 
-![Aynı yer akşam ışığında](../gorseller/gol-kayikhane-aksam.jpg)
-*Aynı yer akşam ışığında*
+| Önce | Şimdi |
+|---|---|
+| ![Önce](../docs/gorsel/k/gol-iskele-once.webp) | ![Şimdi](../docs/gorsel/k/gol-iskele.webp) |
 
-![Gölden kayıkhane ve şatonun kayalığı](../gorseller/sato-kayikhane.jpg)
-*Gölden kayıkhane ve şatonun kayalığı*
+Kayıkhane ve iskele. Kayalık ve rıhtım yeniden yapıldı.
 
-![Gölün öbür ucundan](../gorseller/sato-uzak.jpg)
-*Gölün öbür ucundan*
+## Kareler
 
-![Göl kıyısı; suyun rengi bu görüntüde gerçek değil](../gorseller/gol-kiyi.jpg)
-*Göl kıyısı; suyun rengi bu görüntüde gerçek değil*
+Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçüdür, bir insan boyundadır; oyunda olmayacak. Büyütmek için kareye tıkla.
 
-## Nerede kaldık
+| | | |
+|---|---|---|
+| [![Kayıkhane, iskele ve şatonun kayalığı](../docs/gorsel/k/gol-iskele.webp)](../docs/gorsel/gol-iskele.webp)<br>Kayıkhane, iskele ve şatonun kayalığı | [![Gölden kayıkhane ve şato](../docs/gorsel/k/gol-cephe.webp)](../docs/gorsel/gol-cephe.webp)<br>Gölden kayıkhane ve şato | [![Rıhtım ve şatoya çıkan merdiven](../docs/gorsel/k/gol-rihtim.webp)](../docs/gorsel/gol-rihtim.webp)<br>Rıhtım ve şatoya çıkan merdiven |
+| [![Gölden kıyıya bakış](../docs/gorsel/k/gol-genis.webp)](../docs/gorsel/gol-genis.webp)<br>Gölden kıyıya bakış | [![Kıyının öbür yanı](../docs/gorsel/k/gol-genis-2.webp)](../docs/gorsel/gol-genis-2.webp)<br>Kıyının öbür yanı | [![Göl kıyısı; suyun rengi bu karede gerçek değil](../docs/gorsel/k/gol-kiyi.webp)](../docs/gorsel/gol-kiyi.webp)<br>Göl kıyısı; suyun rengi bu karede gerçek değil |
+| [![Kıyıdaki çayır](../docs/gorsel/k/gol-cayir.webp)](../docs/gorsel/gol-cayir.webp)<br>Kıyıdaki çayır |  |  |
 
-**Yapılan**
+### Önceki hâller
 
-- Göl, kıyı çizgisi ve çevredeki yollar
-- İskele, kayıkhane ve şatoya çıkan taş merdivenin ilk hâli
+| | | |
+|---|---|---|
+| [![Göl akşam ışığında, önceki tur](../docs/gorsel/k/gol-aksam.webp)](../docs/gorsel/gol-aksam.webp)<br>Göl akşam ışığında, önceki tur | [![Göl gece, önceki tur](../docs/gorsel/k/gol-gece.webp)](../docs/gorsel/gol-gece.webp)<br>Göl gece, önceki tur | [![Kayıkhane akşam ışığında, önceki tur](../docs/gorsel/k/gol-kayikhane-aksam.webp)](../docs/gorsel/gol-kayikhane-aksam.webp)<br>Kayıkhane akşam ışığında, önceki tur |
+| [![Kayıkhane gece, önceki tur](../docs/gorsel/k/gol-kayikhane-gece.webp)](../docs/gorsel/gol-kayikhane-gece.webp)<br>Kayıkhane gece, önceki tur | [![Gölden şato, ilk hâli](../docs/gorsel/k/gol-cephe-once.webp)](../docs/gorsel/gol-cephe-once.webp)<br>Gölden şato, ilk hâli | [![Kayıkhane, ilk hâli](../docs/gorsel/k/gol-iskele-once.webp)](../docs/gorsel/gol-iskele-once.webp)<br>Kayıkhane, ilk hâli |
+| [![Kayıkhane ve iskele, önceki tur](../docs/gorsel/k/gol-kayikhane.webp)](../docs/gorsel/gol-kayikhane.webp)<br>Kayıkhane ve iskele, önceki tur | [![Gölden kayıkhane, önceki tur](../docs/gorsel/k/sato-kayikhane.webp)](../docs/gorsel/sato-kayikhane.webp)<br>Gölden kayıkhane, önceki tur | [![Gölün öbür ucundan, önceki tur](../docs/gorsel/k/sato-uzak.webp)](../docs/gorsel/sato-uzak.webp)<br>Gölün öbür ucundan, önceki tur |
 
-**Şimdi yapılan**
-
-- Şatonun göl cephesi ve altındaki kayalık
-
-**Sırada**
-
-- Çimenlik ve sazlığın düzenlenmesi
-- Kayıkların suda denenmesi
-
-## Fikrini bekliyoruz: buraya ne eklenebilir?
+## Sana soruyoruz
 
 - Gölde kayık dışında ne yapılabilir?
 - Kıyıda sabit bir buluşma noktası olsun mu, nasıl bir yer?

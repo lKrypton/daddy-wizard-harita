@@ -2,22 +2,30 @@
 
 [← Ana sayfa](../README.md)
 
-<!-- durum -->
-**Dışı:** 🟠 Yapılıyor · **İçi:** ⚪ Sırada · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
-<!-- /durum -->
+**Dışı:** 🟢 İlk taslak hazır · **İçi:** ⚪ Sırada · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
 
-Trenle gidilen büyük kent. Bir yanda büyücülerin çarşısı, bankası, bakanlığı ve hastanesi; öbür yanda gar önü, pazar, çevre yolu ve liman. Yetişkin karakterlerin işi ve evi daha çok burada olacak.
+Trenle gidilen büyük kent. Büyücülerin çarşısı, bankası, bakanlığı ve hastanesi; öbür yanda gar önü, pazar ve liman. Yetişkin karakterlerin işi ve evi daha çok burada olacak.
+
+[![Çarşı sokağı](../docs/gorsel/kent-carsi-boydan.webp)](../docs/gorsel/kent-carsi-boydan.webp)
+*Çarşı sokağı, taslak görüntü*
+
+## Burada neler var
+
+- Çarşı, banka, bakanlık, hastane, gar, liman ve mahallelerin dışı kuruldu
+- Sokaklarda taş döşeme, vitrinler ve kapı önü lambaları
+- Kapılar şimdilik kapalı: kentte sokaklar gezilir, binalara girilmez
+
+## Sırada ne var
+
+- Oyunda sokak sokak yürüyüş
+- Çarşının tezgâhları ve sokak eşyası
+- Bütün içler: önce çarşı dükkânları, banka ve bakanlık
 
 ## Yakın kroki
 
-![Kent krokisi](../gorseller/kroki-kent.jpg)
+![Kent krokisi](../docs/gorsel/kroki-kent.webp)
 
-Küçük gri kareler sokakları dolduran evlerdir. Mavi kısım limandır. Çarşının iç sokakları da çizili.
-
-## Burada neler olacak
-
-<!-- mekanlar -->
-| No | Mekân | Ne işe yarayacak | Durum |
+| No | Yer | Ne işe yarayacak | Durum |
 |---|---|---|---|
 | 1 | Büyücü çarşısı sokağı | Kentin ana alışveriş caddesi; gösteri ve kalabalık | 🟠 Kaba hâli var |
 | 2 | Büyücü bankası | Hesap, kasa, itiraz bürosu; önünde geniş meydan | 🟠 Dışı var, içi sırada |
@@ -33,88 +41,48 @@ Küçük gri kareler sokakları dolduran evlerdir. Mavi kısım limandır. Çar�
 | 12 | Karanlık sokak antikacısı | Şüpheli eşya, pazarlık, takip | 🟠 Dışı var, içi sırada |
 | 13 | Kent kulüp salonu | Konser, oyun masası, özel gece | 🟠 Dışı var, içi sırada |
 | 14 | Arka sokak evleri | Oturulan evler | 🟠 Dışı var, içi sırada |
-<!-- /mekanlar -->
 
-## Güncel taslak görüntüler
-
-Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçü mankenidir: bir insan boyundadır, oyunda olmayacak.
+## Önce ve şimdi
 
 | Önce | Şimdi |
 |---|---|
-| ![Önce](../gorseller/kent-sokak-once.jpg) | ![Şimdi](../gorseller/kent-sokak.jpg) |
+| ![Önce](../docs/gorsel/k/kent-kutle-havadan.webp) | ![Şimdi](../docs/gorsel/k/kent-kus.webp) |
 
-Çarşıda cübbe dükkânının önü. Geçici kutular kalktı, sokağa taş döşendi, kapıya lamba kondu.
+Kentin tamamı. Boş kutuların yerinde artık evler, sokaklar ve meydanlar var. Bakış tam aynı noktadan değil.
 
-![Çarşıda cübbe dükkânının önü](../gorseller/kent-sokak.jpg)
-*Çarşıda cübbe dükkânının önü*
+| Önce | Şimdi |
+|---|---|
+| ![Önce](../docs/gorsel/k/kent-sokak-once.webp) | ![Şimdi](../docs/gorsel/k/kent-sokak.webp) |
 
-![Aynı yer gece, vitrinler yanıyor](../gorseller/kent-sokak-gece.jpg)
-*Aynı yer gece, vitrinler yanıyor*
+Çarşıda cübbe dükkânının önü. Geçici kutular kalktı, taş zemin ve lamba geldi.
 
-![Çarşı sokağı boydan boya (zemin ve kutular geçici)](../gorseller/kent-carsi.jpg)
-*Çarşı sokağı boydan boya (zemin ve kutular geçici)*
+## Kareler
 
-![Çarşının saatçi tarafı (zemin ve kutular geçici)](../gorseller/kent-carsi-2.jpg)
-*Çarşının saatçi tarafı (zemin ve kutular geçici)*
+Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçüdür, bir insan boyundadır; oyunda olmayacak. Büyütmek için kareye tıkla.
 
-![Çarşının dar yeri (zemin ve kutular geçici)](../gorseller/kent-carsi-3.jpg)
-*Çarşının dar yeri (zemin ve kutular geçici)*
+| | | |
+|---|---|---|
+| [![Çarşı sokağı](../docs/gorsel/k/kent-carsi-boydan.webp)](../docs/gorsel/kent-carsi-boydan.webp)<br>Çarşı sokağı | [![Liman, denizden](../docs/gorsel/k/kent-liman.webp)](../docs/gorsel/kent-liman.webp)<br>Liman, denizden | [![Çarşı ve banka meydanı, yukarıdan](../docs/gorsel/k/kent-carsi-kus.webp)](../docs/gorsel/kent-carsi-kus.webp)<br>Çarşı ve banka meydanı, yukarıdan |
+| [![Mürekkepçinin köşesi; tabeladaki ad deneme](../docs/gorsel/k/kent-kose.webp)](../docs/gorsel/kent-kose.webp)<br>Mürekkepçinin köşesi; tabeladaki ad deneme | [![Büyücü bankası](../docs/gorsel/k/kent-banka-onu.webp)](../docs/gorsel/kent-banka-onu.webp)<br>Büyücü bankası | [![Kentin tamamı](../docs/gorsel/k/kent-kus.webp)](../docs/gorsel/kent-kus.webp)<br>Kentin tamamı |
+| [![Çarşının girişi](../docs/gorsel/k/kent-carsi-girisi.webp)](../docs/gorsel/kent-carsi-girisi.webp)<br>Çarşının girişi | [![Banka meydanının kemerli evleri](../docs/gorsel/k/kent-revak.webp)](../docs/gorsel/kent-revak.webp)<br>Banka meydanının kemerli evleri | [![Saatçinin önü](../docs/gorsel/k/kent-saatci.webp)](../docs/gorsel/kent-saatci.webp)<br>Saatçinin önü |
+| [![Çarşının ortası; tabeladaki ad deneme](../docs/gorsel/k/kent-carsi-orta.webp)](../docs/gorsel/kent-carsi-orta.webp)<br>Çarşının ortası; tabeladaki ad deneme | [![Çarşının dar yeri](../docs/gorsel/k/kent-carsi-dar.webp)](../docs/gorsel/kent-carsi-dar.webp)<br>Çarşının dar yeri | [![Arka sokak](../docs/gorsel/k/kent-arka-sokak.webp)](../docs/gorsel/kent-arka-sokak.webp)<br>Arka sokak |
+| [![Liman yukarıdan](../docs/gorsel/k/kent-liman-kus.webp)](../docs/gorsel/kent-liman-kus.webp)<br>Liman yukarıdan | [![Rıhtım boyu](../docs/gorsel/k/kent-liman-yol.webp)](../docs/gorsel/kent-liman-yol.webp)<br>Rıhtım boyu | [![Banka ve meydanı, yukarıdan](../docs/gorsel/k/kent-banka-kus.webp)](../docs/gorsel/kent-banka-kus.webp)<br>Banka ve meydanı, yukarıdan |
+| [![Hastane yukarıdan](../docs/gorsel/k/kent-hastane-kus.webp)](../docs/gorsel/kent-hastane-kus.webp)<br>Hastane yukarıdan | [![Hastanenin kapısı](../docs/gorsel/k/kent-hastane-kapi.webp)](../docs/gorsel/kent-hastane-kapi.webp)<br>Hastanenin kapısı | [![Bakanlığın kapısı](../docs/gorsel/k/kent-bakanlik-kapi.webp)](../docs/gorsel/kent-bakanlik-kapi.webp)<br>Bakanlığın kapısı |
+| [![Kent garı yukarıdan](../docs/gorsel/k/kent-gar-kus.webp)](../docs/gorsel/kent-gar-kus.webp)<br>Kent garı yukarıdan | [![Kent garının önü](../docs/gorsel/k/kent-gar-onu.webp)](../docs/gorsel/kent-gar-onu.webp)<br>Kent garının önü | [![Çarşıda cübbe dükkânının önü](../docs/gorsel/k/kent-sokak.webp)](../docs/gorsel/kent-sokak.webp)<br>Çarşıda cübbe dükkânının önü |
+| [![Aynı yer gece, vitrinler yanıyor](../docs/gorsel/k/kent-sokak-gece.webp)](../docs/gorsel/kent-sokak-gece.webp)<br>Aynı yer gece, vitrinler yanıyor | [![Bankanın kapısı gece](../docs/gorsel/k/kent-banka-gece.webp)](../docs/gorsel/kent-banka-gece.webp)<br>Bankanın kapısı gece | [![Bakanlığın kapısı gece](../docs/gorsel/k/kent-bakanlik-gece.webp)](../docs/gorsel/kent-bakanlik-gece.webp)<br>Bakanlığın kapısı gece |
+| [![Hastane girişi gece](../docs/gorsel/k/kent-hastane-gece.webp)](../docs/gorsel/kent-hastane-gece.webp)<br>Hastane girişi gece |  |  |
 
-![Mürekkepçinin köşesi (zemin ve kutular geçici)](../gorseller/kent-carsi-4.jpg)
-*Mürekkepçinin köşesi (zemin ve kutular geçici)*
+### Önceki hâller
 
-![Çarşıda köşe dükkânlar (zemin ve kutular geçici)](../gorseller/kent-carsi-5.jpg)
-*Çarşıda köşe dükkânlar (zemin ve kutular geçici)*
+| | | |
+|---|---|---|
+| [![Kentin ilk hâli, yalnız yerleşimi gösteren kutular](../docs/gorsel/k/kent-kutle-havadan.webp)](../docs/gorsel/kent-kutle-havadan.webp)<br>Kentin ilk hâli, yalnız yerleşimi gösteren kutular | [![Cübbe dükkânının önü, geçici kutularla](../docs/gorsel/k/kent-sokak-once.webp)](../docs/gorsel/kent-sokak-once.webp)<br>Cübbe dükkânının önü, geçici kutularla | [![Çarşı boydan boya, geçici zeminle](../docs/gorsel/k/kent-carsi.webp)](../docs/gorsel/kent-carsi.webp)<br>Çarşı boydan boya, geçici zeminle |
+| [![Saatçi tarafı, geçici zeminle](../docs/gorsel/k/kent-carsi-2.webp)](../docs/gorsel/kent-carsi-2.webp)<br>Saatçi tarafı, geçici zeminle | [![Çarşının dar yeri, geçici zeminle](../docs/gorsel/k/kent-carsi-3.webp)](../docs/gorsel/kent-carsi-3.webp)<br>Çarşının dar yeri, geçici zeminle | [![Mürekkepçinin köşesi, geçici zeminle](../docs/gorsel/k/kent-carsi-4.webp)](../docs/gorsel/kent-carsi-4.webp)<br>Mürekkepçinin köşesi, geçici zeminle |
+| [![Köşe dükkânlar, geçici zeminle](../docs/gorsel/k/kent-carsi-5.webp)](../docs/gorsel/kent-carsi-5.webp)<br>Köşe dükkânlar, geçici zeminle | [![Çarşının geniş yeri, geçici zeminle](../docs/gorsel/k/kent-carsi-meydan.webp)](../docs/gorsel/kent-carsi-meydan.webp)<br>Çarşının geniş yeri, geçici zeminle | [![Çarşının çatıları, geçici arazi](../docs/gorsel/k/kent-carsi-ust.webp)](../docs/gorsel/kent-carsi-ust.webp)<br>Çarşının çatıları, geçici arazi |
+| [![Çarşının ucundaki kapı, geçici zeminle](../docs/gorsel/k/kent-carsi-kapi.webp)](../docs/gorsel/kent-carsi-kapi.webp)<br>Çarşının ucundaki kapı, geçici zeminle | [![Banka, önceki tur](../docs/gorsel/k/kent-banka.webp)](../docs/gorsel/kent-banka.webp)<br>Banka, önceki tur | [![Bakanlık yukarıdan, önceki tur](../docs/gorsel/k/kent-bakanlik.webp)](../docs/gorsel/kent-bakanlik.webp)<br>Bakanlık yukarıdan, önceki tur |
+| [![Hastane girişi, önceki tur](../docs/gorsel/k/kent-hastane.webp)](../docs/gorsel/kent-hastane.webp)<br>Hastane girişi, önceki tur |  |  |
 
-![Çarşının geniş yeri (zemin ve kutular geçici)](../gorseller/kent-carsi-meydan.jpg)
-*Çarşının geniş yeri (zemin ve kutular geçici)*
-
-![Çarşının çatıları (arazi geçici)](../gorseller/kent-carsi-ust.jpg)
-*Çarşının çatıları (arazi geçici)*
-
-![Çarşının ucundaki büyük kapı (zemin ve kutular geçici)](../gorseller/kent-carsi-kapi.jpg)
-*Çarşının ucundaki büyük kapı (zemin ve kutular geçici)*
-
-![Büyücü bankasının önü](../gorseller/kent-banka.jpg)
-*Büyücü bankasının önü*
-
-![Bankanın kapısı gece](../gorseller/kent-banka-gece.jpg)
-*Bankanın kapısı gece*
-
-![Bakanlık yukarıdan](../gorseller/kent-bakanlik.jpg)
-*Bakanlık yukarıdan*
-
-![Bakanlığın kapısı gece](../gorseller/kent-bakanlik-gece.jpg)
-*Bakanlığın kapısı gece*
-
-![Hastane girişi](../gorseller/kent-hastane.jpg)
-*Hastane girişi*
-
-![Hastane girişi gece](../gorseller/kent-hastane-gece.jpg)
-*Hastane girişi gece*
-
-![Kentin tamamı, yalnız yerleşimi gösteren kaba kütle taslağı](../gorseller/kent-kutle-havadan.jpg)
-*Kentin tamamı, yalnız yerleşimi gösteren kaba kütle taslağı*
-
-## Nerede kaldık
-
-**Yapılan**
-
-- Yerleşim, yollar ve arazi
-- Çarşı dükkânlarının, bankanın, bakanlığın ve hastanenin dışı ilk kaba hâliyle kuruldu
-- Taş zemin ve kapı önü lambaları ilk hâliyle kondu
-
-**Şimdi yapılan**
-
-- Bina yüzlerinin, zeminin ve gece ışığının düzeltilmesi
-
-**Sırada**
-
-- Çarşının tezgâhları ve sokak eşyası
-- Dolgu evler ve liman
-- Bütün içler
-
-## Fikrini bekliyoruz: buraya ne eklenebilir?
+## Sana soruyoruz
 
 - Çarşıda hangi dükkân mutlaka olmalı?
 - Limanda nasıl bir iş ya da olay dönebilir?

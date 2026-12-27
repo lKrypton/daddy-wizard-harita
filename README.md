@@ -2,36 +2,49 @@
 
 **➡️ [Tanıtım sayfasını aç](https://lkrypton.github.io/daddy-wizard-harita/)**
 
-Sıfırdan bir büyücülük okulu haritası yapıyoruz: göl kıyısında bir şato, yakınında bir köy, orman ve süpürge sahası, trenle gidilen bir kent ve denizin ortasında bir hapishane adası. Bu sayfa haritanın **bugünkü** durumunu gösterir. Amaç basit: neyin nerede olacağını gör, eksik gördüğünü söyle.
+Sıfırdan bir büyücülük okulu haritası yapıyoruz: göl kıyısında bir şato, yakınında bir köy, orman, düello arenası ve stadyum, trenle gidilen bir kent ve denizin ortasında bir hapishane adası. Bu sayfa haritanın **bugünkü** durumunu gösterir. Amaç basit: neyin nerede olacağını gör, eksik gördüğünü söyle.
 
 <!-- tarih -->
 **Son güncelleme:** 27 Aralık 2026
 <!-- /tarih -->
 
-> **Bilmen gereken:** Buradaki bütün kareler **taslak görüntüdür**. Harita henüz oyunun içinde görülmedi, hiçbir bölge onaylanıp bitmedi. Fikir vermek için en iyi zaman şimdi.
+> **Bilmen gereken:** Buradaki bütün kareler **taslak görüntüdür**. Oyun içindeki ilk test 27 Aralık gecesi başlıyor; hiçbir bölge oyunda onaylanmadı. Fikir vermek için en iyi zaman şimdi.
+
+## Bugün neredeyiz
+
+<!-- sayilar -->
+- **11 / 11** bölgenin dışı kuruldu
+- **51** iç mekân ilk taslak olarak döşendi
+- **890** eşya hazırlandı
+- **64** parça oyun sistemi yazıldı, haritada henüz çalışmıyor
+- **0 / 11** bölge oyunda onaylandı
+<!-- /sayilar -->
 
 ## Kroki
 
-![Haritanın krokisi, sekiz numaralı bölge](gorseller/kroki-dunya.jpg)
+![Haritanın krokisi, on bir numaralı bölge](docs/gorsel/kroki-dunya.webp)
 
 ## Bölgeler ve durum
 
 Bölge adına tıkla: yakın kroki, mekân listesi ve daha çok görüntü orada.
 
 <!-- tablo -->
-| No | Bölge | Ne olacak | Dışı | İçi | Mekânlar | Son kare |
+| No | Bölge | Ne var | Dışı | İçi | Yerler | Son kare |
 |---|---|---|---|---|---|---|
-| 1 | **[Şato](bolgeler/sato.md)** | Okulun kendisi: salonlar, derslikler, yurtlar, kütüphane, kuleler | 🟠 Yapılıyor | ⏸️ Bir kısmı hazır, beklemede | 9 / 22 taslağı hazır | <a href="gorseller/sato-golden.jpg"><img src="gorseller/sato-golden.jpg" width="220" alt="Şato, taslak görüntü"></a> |
-| 2 | **[Göl ve kıyı](bolgeler/gol-ve-kiyi.md)** | Şatonun ayağındaki göl, iskele, kayıkhane, çimenlik | 🟠 Yapılıyor | — | 0 / 5 taslağı hazır | <a href="gorseller/gol-kayikhane.jpg"><img src="gorseller/gol-kayikhane.jpg" width="220" alt="Göl ve kıyı, taslak görüntü"></a> |
-| 3 | **[Köy](bolgeler/koy.md)** | Okulun yakınındaki köy: han, dükkânlar, postane, pazar, kiralık evler | 🟠 Yapılıyor | 🟢 İlk taslak hazır | 19 / 20 taslağı hazır | <a href="gorseller/koy-sokak.jpg"><img src="gorseller/koy-sokak.jpg" width="220" alt="Köy, taslak görüntü"></a> |
-| 4 | **[Okul arazisi ve saha](bolgeler/okul-arazisi.md)** | Seralar, yaratık alanı, süpürge sahası, düello alanı, köy yolu | 🟢 İlk taslak hazır | 🟢 İlk taslak hazır | 17 / 20 taslağı hazır | <a href="gorseller/arazi-seralar.jpg"><img src="gorseller/arazi-seralar.jpg" width="220" alt="Okul arazisi ve saha, taslak görüntü"></a> |
-| 5 | **[Orman ve dağ geçidi](bolgeler/orman.md)** | Bekçi kulübesi, iz sürme yolu, taş çember, dağ geçidi | 🟢 İlk taslak hazır | 🟢 İlk taslak hazır | 5 / 6 taslağı hazır | <a href="gorseller/orman-patika.jpg"><img src="gorseller/orman-patika.jpg" width="220" alt="Orman ve dağ geçidi, taslak görüntü"></a> |
-| 6 | **[Kent](bolgeler/kent.md)** | Büyücü çarşısı, banka, bakanlık, hastane, liman, kiralık yerler | 🟠 Yapılıyor | ⚪ Sırada | 0 / 14 taslağı hazır | <a href="gorseller/kent-sokak.jpg"><img src="gorseller/kent-sokak.jpg" width="220" alt="Kent, taslak görüntü"></a> |
-| 7 | **[Hapishane adası](bolgeler/hapishane-adasi.md)** | Denizin ortasında surlu hapishane: kabul, hücreler, görüş, nöbet | 🟠 Yapılıyor | ⚪ Sırada | 0 / 10 taslağı hazır | <a href="gorseller/ada-havadan.jpg"><img src="gorseller/ada-havadan.jpg" width="220" alt="Hapishane adası, taslak görüntü"></a> |
-| 8 | **[Tren hattı](bolgeler/tren-hatti.md)** | Köy garı ile kent garı arasında deniz üstünden giden gerçek hat | 🟠 Yapılıyor | ⏸️ Bir kısmı hazır, beklemede | 3 / 8 taslağı hazır | <a href="gorseller/tren-gar.jpg"><img src="gorseller/tren-gar.jpg" width="220" alt="Tren hattı, taslak görüntü"></a> |
+| 1 | **[Şato](bolgeler/sato.md)** | Okulun kendisi: salonlar, derslikler, yurtlar, kütüphane, kuleler | 🟢 İlk taslak hazır | ⏸️ Bir kısmı hazır | 9 / 22 taslağı hazır | [![Şato, taslak görüntü](docs/gorsel/k/sato-gol-genis.webp)](docs/gorsel/sato-gol-genis.webp) |
+| 2 | **[Göl ve kıyı](bolgeler/gol-ve-kiyi.md)** | Şatonun ayağındaki göl, iskele, kayıkhane, çimenlik | 🟢 İlk taslak hazır | — | 0 / 5 taslağı hazır | [![Göl ve kıyı, taslak görüntü](docs/gorsel/k/gol-iskele.webp)](docs/gorsel/gol-iskele.webp) |
+| 3 | **[Köy](bolgeler/koy.md)** | Okulun yakınındaki köy: han, dükkânlar, postane, pazar, kiralık evler | 🟢 İlk taslak hazır | 🟢 İlk taslak hazır | 19 / 20 taslağı hazır | [![Köy, taslak görüntü](docs/gorsel/k/koy-ana-gece.webp)](docs/gorsel/koy-ana-gece.webp) |
+| 4 | **[Düello arenası](bolgeler/arena.md)** | Yıkık taş duvarların içinde düello halkası, iki katlı galeri ve seyir terası | 🟢 İlk taslak hazır | — | 2 / 2 taslağı hazır | [![Düello arenası, taslak görüntü](docs/gorsel/k/arena-gece.webp)](docs/gorsel/arena-gece.webp) |
+| 5 | **[Stadyum](bolgeler/stadyum.md)** | Süpürge sporu stadyumu, büfe ve çadırlar, hangar, uçuş çayırı, halkalı parkur | 🟢 İlk taslak hazır | 🟢 İlk taslak hazır | 5 / 6 taslağı hazır | [![Stadyum, taslak görüntü](docs/gorsel/k/stadyum-kus.webp)](docs/gorsel/stadyum-kus.webp) |
+| 6 | **[Okul arazisi](bolgeler/okul-arazisi.md)** | Seralar, yaratık alanı, köprüler, değirmen ve köy yolu | 🟢 İlk taslak hazır | 🟢 İlk taslak hazır | 12 / 13 taslağı hazır | [![Okul arazisi, taslak görüntü](docs/gorsel/k/arazi-seralar-gece.webp)](docs/gorsel/arazi-seralar-gece.webp) |
+| 7 | **[Orman ve dağ geçidi](bolgeler/orman.md)** | Bekçi kulübesi, iz sürme yolu, taş çember, dağ geçidi | 🟢 İlk taslak hazır | 🟢 İlk taslak hazır | 5 / 6 taslağı hazır | [![Orman ve dağ geçidi, taslak görüntü](docs/gorsel/k/orman-patika.webp)](docs/gorsel/orman-patika.webp) |
+| 8 | **[Köy garı](bolgeler/gar.md)** | Köyün tren garı: hol, saat kulesi, peron, yaya köprüsü ve karşı peron | 🟢 İlk taslak hazır | 🟢 İlk taslak hazır | 3 / 3 taslağı hazır | [![Köy garı, taslak görüntü](docs/gorsel/k/gar-gece-peron.webp)](docs/gorsel/gar-gece-peron.webp) |
+| 9 | **[Kent](bolgeler/kent.md)** | Büyücü çarşısı, banka, bakanlık, hastane, liman, kiralık yerler | 🟢 İlk taslak hazır | ⚪ Sırada | 0 / 14 taslağı hazır | [![Kent, taslak görüntü](docs/gorsel/k/kent-carsi-boydan.webp)](docs/gorsel/kent-carsi-boydan.webp) |
+| 10 | **[Hapishane adası](bolgeler/hapishane-adasi.md)** | Denizin ortasında surlu hapishane: kabul, hücreler, görüş, nöbet | 🟢 İlk taslak hazır | ⚪ Sırada | 0 / 10 taslağı hazır | [![Hapishane adası, taslak görüntü](docs/gorsel/k/ada-deniz.webp)](docs/gorsel/ada-deniz.webp) |
+| 11 | **[Tren hattı](bolgeler/tren-hatti.md)** | Köy garı ile kent garı arasında deniz üstünden giden gerçek hat | 🟢 İlk taslak hazır | ⚪ Sırada | 0 / 5 taslağı hazır | [![Tren hattı, taslak görüntü](docs/gorsel/k/tren-ray.webp)](docs/gorsel/tren-ray.webp) |
 <!-- /tablo -->
 
-**İşaretler:** ✅ oyunda onaylandı, bitti (**henüz yok**) · 🟢 ilk taslağı hazır, oyunda denenecek · 🟠 yapılıyor · ⏸️ bir kısmı hazır, dış görünüş bitene kadar bekliyor · ⚪ sırada
+**İşaretler:** ✅ oyunda onaylandı, bitti (**henüz yok**) · 🟢 ilk taslağı hazır, oyunda denenecek · 🟠 yapılıyor · ⏸️ bir kısmı hazır · ⚪ sırada
 
 ## Nasıl öneri verilir?
 
@@ -41,19 +54,16 @@ Bölge adına tıkla: yakın kroki, mekân listesi ve daha çok görüntü orada
 
 ## Oyundaki harita (minimap) ne durumda?
 
-Kendi minimap'imizi çiziyoruz: gündüz ve gece ayrı renkte. Köy, şato, yollar ve orman çizili; kent ve adanın binaları daha eklenmedi. Görünüşü hâlâ yumuşatılıyor, oyunda denenmedi.
+Kendi haritamızı çiziyoruz: gündüz ve gece ayrı renkte. Bütün dünya çizildi; oyunda daha denenmedi.
 
 | Gündüz | Gece |
 |---|---|
-| ![Minimap gündüz](gorseller/minimap-gunduz.jpg) | ![Minimap gece](gorseller/minimap-gece.jpg) |
-
-| Köy, yakından | Şato, yakından |
-|---|---|
-| ![Köy minimap](gorseller/minimap-koy.jpg) | ![Şato minimap](gorseller/minimap-sato.jpg) |
+| ![Okul adası, gündüz](docs/gorsel/minimap-okul-gunduz.webp) | ![Okul adası, gece](docs/gorsel/minimap-okul-gece.webp) |
+| ![Haritanın tamamı, gündüz](docs/gorsel/minimap-tam-gunduz.webp) | ![Haritanın tamamı, gece](docs/gorsel/minimap-tam-gece.webp) |
 
 ## Daha fazlası
 
-- **[İçerik](icerik.md):** dersler, yurtlar, dükkânlar, etkinlik yerleri ve oyuncular için ayrılan boş parseller
+- **[İçerik](icerik.md):** oyun sistemleri, dersler, yurtlar, dükkânlar, etkinlik yerleri ve oyuncular için ayrılan boş parseller
 - **[Yol haritası](yol-haritasi.md):** hangi sırayla ilerliyoruz
 
-**Görüntülerdeki işaretler:** Kırmızı figür ölçü mankenidir, bir insan boyundadır. Oyunda olmayacak.
+**Görüntülerdeki işaretler:** Kırmızı figür ölçü mankenidir, bir insan boyundadır. Oyunda olmayacak. Karelerin ışığı ve kontrastı hafifçe belirginleştirildi.

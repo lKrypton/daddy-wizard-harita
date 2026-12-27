@@ -2,22 +2,30 @@
 
 [← Ana sayfa](../README.md)
 
-<!-- durum -->
 **Dışı:** 🟢 İlk taslak hazır · **İçi:** 🟢 İlk taslak hazır · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
-<!-- /durum -->
 
 Okulun kuzeyindeki sık orman ve dağın kapısı. İz sürme dersi, bekçi görevleri ve gece gezileri için. Ormanda krokide göstermediğimiz yerler de var; onları oyunda keşfetmek gerekecek.
 
+[![Orman patikası](../docs/gorsel/orman-patika.webp)](../docs/gorsel/orman-patika.webp)
+*Orman patikası, taslak görüntü*
+
+## Burada neler var
+
+- Ağaçlar, eğreltiler, patikalar ve araba yolu
+- Bekçi kulübesi ve içi, taş çember, dağ geçidi, baykuş tüneği
+
+## Sırada ne var
+
+- İz sürme patikasının işaretleri ve durakları
+- Gece ışığının ve sisin ayarı
+
 ## Yakın kroki
 
-![Orman ve dağ geçidi krokisi](../gorseller/kroki-orman.jpg)
+![Orman ve dağ geçidi krokisi](../docs/gorsel/kroki-orman.webp)
 
 Dağ gözetleme kulesi çok uzakta kaldığı için bu krokide yok.
 
-## Burada neler olacak
-
-<!-- mekanlar -->
-| No | Mekân | Ne işe yarayacak | Durum |
+| No | Yer | Ne işe yarayacak | Durum |
 |---|---|---|---|
 | 1 | Bekçi kulübesi | Orman bekçisinin evi; yaratık dersi buradan başlar | 🟢 İlk taslağı hazır |
 | 2 | İz sürme patikası | İz sürme dersi ve bekçiyle orman yürüyüşü | ⚪ Sırada |
@@ -25,41 +33,19 @@ Dağ gözetleme kulesi çok uzakta kaldığı için bu krokide yok.
 | 4 | Dağ geçidi | Dağın kapısı; keşif gezilerinin başladığı yer | 🟢 İlk taslağı hazır |
 | 5 | Dağ baykuş tüneği | Dağdaki posta noktası | 🟢 İlk taslağı hazır |
 | – | Dağ gözetleme kulesi | Uzaktan görünen yapı; dekor | 🟢 İlk taslağı hazır |
-<!-- /mekanlar -->
 
-## Güncel taslak görüntüler
+## Kareler
 
-Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçü mankenidir: bir insan boyundadır, oyunda olmayacak.
+Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçüdür, bir insan boyundadır; oyunda olmayacak. Büyütmek için kareye tıkla.
 
-![Orman patikası](../gorseller/orman-patika.jpg)
-*Orman patikası*
+| | | |
+|---|---|---|
+| [![Orman patikası](../docs/gorsel/k/orman-patika.webp)](../docs/gorsel/orman-patika.webp)<br>Orman patikası | [![Bekçi kulübesi](../docs/gorsel/k/orman-kulube.webp)](../docs/gorsel/orman-kulube.webp)<br>Bekçi kulübesi | [![Ormanın içine iniş](../docs/gorsel/k/orman-inis.webp)](../docs/gorsel/orman-inis.webp)<br>Ormanın içine iniş |
+| [![Eğreltilerin arasında patika](../docs/gorsel/k/orman-kol.webp)](../docs/gorsel/orman-kol.webp)<br>Eğreltilerin arasında patika | [![Ormandan geçen araba yolu](../docs/gorsel/k/orman-araba-yolu.webp)](../docs/gorsel/orman-araba-yolu.webp)<br>Ormandan geçen araba yolu | [![Bekçi kulübesinin içi](../docs/gorsel/k/orman-bekci-ic.webp)](../docs/gorsel/orman-bekci-ic.webp)<br>Bekçi kulübesinin içi |
+| [![Dağ geçidi gece](../docs/gorsel/k/orman-gecit-gece.webp)](../docs/gorsel/orman-gecit-gece.webp)<br>Dağ geçidi gece | [![Dağ baykuş tüneği](../docs/gorsel/k/orman-tunek.webp)](../docs/gorsel/orman-tunek.webp)<br>Dağ baykuş tüneği | [![Yosunlu yamaç](../docs/gorsel/k/orman-yamac.webp)](../docs/gorsel/orman-yamac.webp)<br>Yosunlu yamaç |
+| [![Yaşlı ağaçlar](../docs/gorsel/k/orman-agaclar.webp)](../docs/gorsel/orman-agaclar.webp)<br>Yaşlı ağaçlar |  |  |
 
-![Bekçi kulübesi](../gorseller/orman-kulube.jpg)
-*Bekçi kulübesi*
-
-![Dağ geçidi gece](../gorseller/orman-gecit-gece.jpg)
-*Dağ geçidi gece*
-
-![Dağ baykuş tüneği](../gorseller/orman-tunek.jpg)
-*Dağ baykuş tüneği*
-
-## Nerede kaldık
-
-**Yapılan**
-
-- Ağaçlar, patikalar ve araba yolu
-- Bekçi kulübesi, taş çember, dağ geçidi ve baykuş tüneğinin ilk hâli
-
-**Şimdi yapılan**
-
-- Bu bölgede şu an çalışma yok; önce şato ve köy bitecek
-
-**Sırada**
-
-- İz sürme patikasının işaretleri ve durakları
-- Gece ışığının ve sisin ayarı
-
-## Fikrini bekliyoruz: buraya ne eklenebilir?
+## Sana soruyoruz
 
 - Ormanda oyuncuyu ne korkutsun?
 - Orman bekçisi rolünün günlük işi ne olsun?

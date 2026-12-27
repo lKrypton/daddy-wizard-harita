@@ -31,9 +31,8 @@
   bolge.addEventListener("pointerover", e => { const x = e.target.closest("[data-b]"); $$("[data-b]", bolge).forEach(y => y.classList.toggle("ustunde", !!x && y.dataset.b === x.dataset.b)); });
   secilen("sato");
 
-  // uzun mekân listeleri
-  $$(".hepsi").forEach(d => { const k = d.parentElement, yazi = d.textContent; k.classList.add("kapali");
-    d.onclick = () => { const kapali = k.classList.toggle("kapali"); d.textContent = kapali ? yazi : "Kısalt"; d.setAttribute("aria-expanded", !kapali); }; });
+  // geniş ekranda kısa yer listeleri açık durur
+  if (innerWidth > 1080) $$(".mekan").forEach(m => m.open = $$("li", m).length <= 14);
 
   // önce / şimdi
   $$(".karsi input").forEach(i => i.oninput = () => i.parentElement.style.setProperty("--p", i.value + "%"));
@@ -48,15 +47,25 @@
     sekme.scrollTo({ left: a.offsetLeft - (sekme.clientWidth - a.offsetWidth) / 2 }); }), { rootMargin: "-30% 0px -65%" });
   $$(".bolge").forEach(b => goz.observe(b));
 
-  // büyük görüntü
-  const d = $(".buyuk"), im = $("img", d), yz = $("p", d); let dizi = [], no = 0;
+  // galeri: süzgeç ve parça parça gösterme
+  const duvar = $$(".duvar .kare"), cip = $$(".cipler button"), daha = $(".daha"), PARCA = 24; let suz = "hepsi", acik = PARCA;
+  const uyan = () => duvar.filter(a => suz === "hepsi" || a.dataset.b === suz || a.dataset.t.split(" ").includes(suz));
+  const diz = () => { const u = uyan(), g = new Set(u.slice(0, acik)); duvar.forEach(a => a.hidden = !g.has(a)); daha.hidden = u.length <= acik; daha.textContent = `Daha fazla göster (${u.length - acik} kare daha)`; };
+  const sec_ = (k, bas = PARCA) => { suz = k; acik = bas; cip.forEach(b => { const s = b.dataset.suz === k; b.setAttribute("aria-pressed", s); if (s) b.parentElement.scrollTo({ left: b.offsetLeft - 40 }); }); diz(); };
+  cip.forEach(b => b.onclick = () => sec_(b.dataset.suz)); daha.onclick = () => { const n = acik; acik += PARCA * 2; diz(); uyan()[n]?.focus({ preventScroll: true }); };
+  $$("a[data-suz]").forEach(a => a.addEventListener("click", () => sec_(a.dataset.suz))); diz();
+
+  // büyük görüntü: bölgeden açılınca o bölgenin bütün kareleri gezilir
+  const d = $(".buyuk"), im = $("img", d), yz = $("p", d), AD = Object.fromEntries(cip.map(b => [b.dataset.suz, b.firstChild.data.trim()])); let dizi = [], no = 0;
   const goster = n => { no = (n + dizi.length) % dizi.length; const a = dizi[no]; im.src = a.getAttribute("href"); im.alt = $("img", a).alt;
-    yz.textContent = a.dataset.yazi + " · taslak görüntü" + (dizi.length > 1 ? ` · ${no + 1}\u00a0/\u00a0${dizi.length}` : ""); d.classList.toggle("tek", dizi.length < 2); };
+    yz.textContent = [AD[a.dataset.b], a.dataset.yazi, "taslak görüntü", "figur" in a.dataset && "kırmızı figür ölçüdür, oyunda olmayacak", dizi.length > 1 && `${no + 1}\u00a0/\u00a0${dizi.length}`].filter(Boolean).join(" · ");
+    d.classList.toggle("tek", dizi.length < 2); if (dizi.length > 1) new Image().src = dizi[(no + 1) % dizi.length].getAttribute("href"); };
   document.addEventListener("click", e => { const a = e.target.closest("a.kare"); if (!a) return; e.preventDefault();
-    const k = a.closest(".bolge, .kart, .uclu"); dizi = k ? $$("a.kare", k) : [a]; goster(dizi.indexOf(a)); d.showModal(); });
+    const h = a.getAttribute("href"); dizi = a.closest(".duvar") ? uyan() : a.dataset.b ? duvar.filter(x => x.dataset.b === a.dataset.b) : $$("a.kare", a.parentElement);
+    goster(Math.max(0, dizi.findIndex(x => x.getAttribute("href") === h))); d.showModal(); });
   $(".geri", d).onclick = () => goster(no - 1); $(".ileri", d).onclick = () => goster(no + 1); $(".kapat", d).onclick = () => d.close();
   d.addEventListener("click", e => { if (e.target === d) d.close(); });
-  d.addEventListener("keydown", e => { if (dizi.length > 1 && e.key === "ArrowLeft") goster(no - 1); if (dizi.length > 1 && e.key === "ArrowRight") goster(no + 1); });
+  d.addEventListener("keydown", e => { const s = { ArrowLeft: no - 1, ArrowRight: no + 1, Home: 0, End: dizi.length - 1 }[e.key]; if (s !== undefined && dizi.length > 1) { e.preventDefault(); goster(s); } });
   let x0 = null; d.addEventListener("touchstart", e => x0 = e.touches[0].clientX, { passive: true });
   d.addEventListener("touchend", e => { const f = e.changedTouches[0].clientX - x0; if (dizi.length > 1 && Math.abs(f) > 50) goster(no + (f < 0 ? 1 : -1)); });
 })();

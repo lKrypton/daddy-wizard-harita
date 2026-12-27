@@ -2,7 +2,18 @@
 
 [← Ana sayfa](README.md)
 
-Haritada oyuncuların ne yapacağının kısa listesi. Oyun tarafındaki işlerin bir kısmı hazırlandı ama hiçbiri bu haritada denenmedi.
+Haritada oyuncuların ne yapacağının kısa listesi. Oyun tarafının kodu yazıldı ama hiçbiri bu haritada denenmedi.
+
+## Oyun sistemleri
+
+<!-- parca-sayi -->64<!-- /parca-sayi --> parçanın kodu yazıldı. Bir kısmı yalnız deneme ortamında denendi, bir kısmı hiç denenmedi. Haritada henüz hiçbiri çalışmıyor.
+
+- **Okul:** dersler, yurtlar, sınavlar, ilerleme, disiplin, kütüphane, kulüpler ve süpürge sporu maçları.
+- **Büyü:** büyü yapma, hakemli düello, iksir kaynatma, bitki yetiştirme.
+- **Kurumlar:** bakanlık, kolluk, öğretmenlik ve karanlık düzen; her birinin kendi işi ve yetkisi var.
+- **Dünya:** keşif, baykuş postası, dükkânlar, ulaşım, yaratıklar ve parti kurma.
+- **Günlük yaşam:** para, envanter, sağlık, karakterin durumu, taşıtlar ve kapı kilitleri.
+- **Oyuncu:** karakter seçimi, kimlik, ekran göstergeleri, oyuncu listesi, duraklatma menüsü, yükleme ekranı ve yönetim.
 
 ## Okul hayatı
 
@@ -15,9 +26,9 @@ Haritada oyuncuların ne yapacağının kısa listesi. Oyun tarafındaki işleri
 
 | Ne | Nerede |
 |---|---|
-| Süpürge sporu maçları | Okul sahası, tribünlü |
-| Uçuş dersi ve sekiz halkalı parkur | Saha çevresi |
-| Düello: ders, izleyicili maç, turnuva | Şatodaki kapalı salon ve sahadaki açık alan |
+| Süpürge sporu maçları | Stadyum |
+| Uçuş dersi ve sekiz halkalı parkur | Stadyumun yanı |
+| Düello: ders, izleyicili maç, turnuva | Düello arenası ve şatodaki kapalı salon |
 | İksir yapımı ve malzeme toplama | İksir derslikleri, seralar, bitki bahçesi |
 | Yaratık bakımı | Bakım alanı ve kanatlı yaratık bakım evi |
 | İz sürme ve gece gezisi | Orman |
@@ -55,10 +66,10 @@ Aklımıza gelenler: tiyatro ve dans salonu, ahır ve araba kiralama, demirci, �
 
 ## Eşyalar
 
-Odaları dolduran 790 eşya hazırlandı. Birkaçı (taslak görüntü):
+Odaları dolduran <!-- esya-sayi -->890<!-- /esya-sayi --> eşya hazırlandı. Birkaçı (taslak görüntü):
 
-![Eşya örnekleri](gorseller/esya-ornekleri.jpg)
+![Eşya örnekleri](docs/gorsel/esya-ornekleri.webp)
 
-![Eşya örnekleri, ikinci levha](gorseller/esya-ornekleri-2.jpg)
+![Eşya örnekleri, ikinci levha](docs/gorsel/esya-ornekleri-2.webp)
 
-![Eşya örnekleri, üçüncü levha](gorseller/esya-ornekleri-3.jpg)
+![Eşya örnekleri, üçüncü levha](docs/gorsel/esya-ornekleri-3.webp)
