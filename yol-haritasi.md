@@ -14,3 +14,5 @@ Sıra belli, tarih vermiyoruz. Bir adım beğenilmeden sonrakine geçmiyoruz.
 
 **Oyunda onaylanan bölge henüz yok.** Buradaki her şey taslaktır ve değişebilir.
 
+![Haritanın tamamı, kaba kütle taslağı](gorseller/dunya-kutle.jpg)
+*Üç kara parçası ve tren köprüsü. Yalnız yerleşimi gösteren kaba kütle taslağı.*

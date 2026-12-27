@@ -22,7 +22,7 @@ Denizin ortasında, surla çevrili hapishane. Kayıkla gidilir. Tutuklu, görevl
 | 3 | Sevk holü | Tutuklunun getirildiği yer, arama | 🟠 Dışı var, içi sırada |
 | 4 | Kayıt ve kabul | Kayıt, eşya teslimi | 🟠 Dışı var, içi sırada |
 | 5 | Hücre bloğu | Tutuklu yaşamı | 🟠 Dışı var, içi sırada |
-| 6 | İç avlu | Hava alma, iş, karşılaşma | ⚪ Sırada |
+| 6 | İç avlu | Hava alma, iş, karşılaşma | 🟠 Kaba hâli var |
 | 7 | Görüş odası | Ziyaretçiyle görüşme | 🟠 Dışı var, içi sırada |
 | 8 | Hapishane reviri | Tedavi | 🟠 Dışı var, içi sırada |
 | 9 | Nöbet kulesi | Gözetleme, görevli rolü | 🟠 Dışı var, içi sırada |
@@ -33,17 +33,53 @@ Denizin ortasında, surla çevrili hapishane. Kayıkla gidilir. Tutuklu, görevl
 
 Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçü mankenidir: bir insan boyundadır, oyunda olmayacak.
 
+![Deniz kapısı ve surun önü](../gorseller/ada-sur.jpg)
+*Deniz kapısı ve surun önü*
+
 ![Deniz kapısı ve sur, yukarıdan](../gorseller/ada-havadan.jpg)
 *Deniz kapısı ve sur, yukarıdan*
-
-![Deniz kapısının önden görünüşü](../gorseller/ada-on.jpg)
-*Deniz kapısının önden görünüşü*
 
 ![Deniz kapısı, yaya gözünden](../gorseller/ada-kapi.jpg)
 *Deniz kapısı, yaya gözünden*
 
 ![Deniz kapısı gece](../gorseller/ada-kapi-gece.jpg)
 *Deniz kapısı gece*
+
+![Rıhtımdan hapishaneye bakış](../gorseller/ada-rihtim.jpg)
+*Rıhtımdan hapishaneye bakış*
+
+![Rıhtımın vinci ve deposu](../gorseller/ada-vinc.jpg)
+*Rıhtımın vinci ve deposu*
+
+![Sevk holünün kapısı](../gorseller/ada-sevk.jpg)
+*Sevk holünün kapısı*
+
+![Kayıt ve kabul binası](../gorseller/ada-kayit.jpg)
+*Kayıt ve kabul binası*
+
+![Görüş odasının dışı](../gorseller/ada-gorus.jpg)
+*Görüş odasının dışı*
+
+![Hapishane reviri](../gorseller/ada-revir.jpg)
+*Hapishane reviri*
+
+![Hücre bloğu, iç avludan](../gorseller/ada-hucre.jpg)
+*Hücre bloğu, iç avludan*
+
+![Hücre bloğunun yanı](../gorseller/ada-hucre-yol.jpg)
+*Hücre bloğunun yanı*
+
+![Nöbet kulesi](../gorseller/ada-kule.jpg)
+*Nöbet kulesi*
+
+![Kıyı feneri](../gorseller/ada-fener.jpg)
+*Kıyı feneri*
+
+![Fenerden hapishaneye bakış](../gorseller/ada-fener-yol.jpg)
+*Fenerden hapishaneye bakış*
+
+![Fenerin evi](../gorseller/ada-fener-ev.jpg)
+*Fenerin evi*
 
 ![Adanın tamamı, yalnız yerleşimi gösteren kaba kütle taslağı](../gorseller/ada-kutle-havadan.jpg)
 *Adanın tamamı, yalnız yerleşimi gösteren kaba kütle taslağı*
@@ -53,7 +89,7 @@ Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçü 
 **Yapılan**
 
 - Adanın arazisi ve yolları
-- Surun, kulelerin ve ana binaların dışı ilk kaba hâliyle kuruldu
+- Surun, kulelerin, bütün binaların, rıhtımın ve fenerin dışı ilk hâliyle kuruldu
 - Taş yol ve kapı meşaleleri ilk hâliyle kondu
 
 **Şimdi yapılan**

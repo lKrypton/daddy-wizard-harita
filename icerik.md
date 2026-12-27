@@ -29,7 +29,7 @@ Haritada oyuncuların ne yapacağının kısa listesi. Oyun tarafındaki işleri
 ## Dükkânlar
 
 - **Köyde:** iki han, iksir dükkânı, aktar, şekerci, terzi, süpürge tamircisi, yaratık malzemecisi, çanta atölyesi, fırın, tohumcu, kitapçı, açık pazar.
-- **Kentte:** han, asacı, cübbe dükkânı, kitapçı, kazan dükkânı, iksir malzemecisi. Birkaç yeri de kendin bulacaksın.
+- **Kentte:** han, asacı, cübbe dükkânı, kitapçı, kazan dükkânı, iksir malzemecisi. Gazete matbaası, antikacı ve kulüp salonu da var.
 
 ## Tren yolculuğu
 
@@ -55,6 +55,10 @@ Aklımıza gelenler: tiyatro ve dans salonu, ahır ve araba kiralama, demirci, �
 
 ## Eşyalar
 
-Odaları dolduran 750'den fazla eşya hazırlandı. Birkaçı (taslak görüntü):
+Odaları dolduran 790 eşya hazırlandı. Birkaçı (taslak görüntü):
 
 ![Eşya örnekleri](gorseller/esya-ornekleri.jpg)
+
+![Eşya örnekleri, ikinci levha](gorseller/esya-ornekleri-2.jpg)
+
+![Eşya örnekleri, üçüncü levha](gorseller/esya-ornekleri-3.jpg)

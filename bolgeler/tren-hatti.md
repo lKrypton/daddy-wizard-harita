@@ -22,10 +22,10 @@ Peronlar, emanet odası ve bagaj denetimi garların içinde; bu yüzden krokide 
 | 1 | Köy garı bilet holü | Bilet, bekleme, çay köşesi | 🟢 İlk taslağı hazır |
 | – | Köy garı peronu | Karşılama ve uğurlama | 🟢 İlk taslağı hazır |
 | – | Köy garı emanet odası | Bavul bırakma, kayıp eşya | 🟢 İlk taslağı hazır |
-| 4 | Ray hattı ve viyadük | Tünel, boğaz köprüsü ve deniz üstünde uzun köprü | ⚪ Sırada |
+| 4 | Ray hattı ve viyadük | Tünel, boğaz köprüsü ve deniz üstünde uzun köprü | 🟠 Kaba hâli var |
 | – | Buharlı tren | Yolculuk sırasında tanışma ve sohbet; vagon içinde 24 yolcu | ⚪ Sırada |
 | 6 | Kent garı bilet holü | Kente ilk adım | 🟠 Dışı var, içi sırada |
-| – | Kent garı büyücü peronu | Okul treninin kalktığı peron | ⚪ Sırada |
+| – | Kent garı büyücü peronu | Okul treninin kalktığı peron | 🟠 Kaba hâli var |
 | – | Kent garı bagaj denetimi | Bavul denetimi, görevli rolü | 🟠 Dışı var, içi sırada |
 <!-- /mekanlar -->
 

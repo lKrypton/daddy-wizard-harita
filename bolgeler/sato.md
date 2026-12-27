@@ -24,21 +24,21 @@ Haritanın kalbi. Öğrenciler burada yatar, ders görür, yemek yer, yurdu içi
 | 3 | Büyük salon | Yemekler, açılış ve ödül törenleri, yurt puanları | 🟢 İlk taslağı hazır |
 | 4 | Büyük merdiven | Katları bağlayan ana merdiven, şatonun kalbi | 🟠 Kuruldu, eşyası eksik |
 | 5 | Camlı iç avlu | Ders arası buluşma, kulüp tanıtımı, küçük etkinlik | 🟠 Kuruldu, eşyası eksik |
-| 6 | Kupa odası | Yurt başarıları ve ödüller | 🟠 Dışı var, içi sırada |
+| 6 | Kupa odası | Yurt başarıları ve ödüller | 🟢 İlk taslağı hazır |
 | 7 | Kapalı düello salonu | Düello dersi ve turnuva | 🟠 Dışı var, içi sırada |
-| 8 | Kütüphane ve etüt odası | Kitap ödünç alma, ders çalışma, araştırma | 🟠 3 bölümden 2 tanesinin ilk taslağı hazır |
+| 8 | Kütüphane ve etüt odası | Kitap ödünç alma, ders çalışma, araştırma | 🟢 İlk taslağı hazır |
 | 9 | Batı kanadı derslikleri | Büyü kuramı, eski yazılar, tarih, sayı kuramı, kehanet, hukuk; sınav salonu | 🟠 8 bölümden 1 tanesinin ilk taslağı hazır |
-| 10 | Doğu kanadı derslikleri | Asa talimi, savunma, biçim değiştirme, tılsım, şifacılık uygulaması | 🟠 8 bölümden 2 tanesinin ilk taslağı hazır |
-| 11 | İksir derslikleri | Kazan başında ders, damıtma sınavı, malzeme bankosu, simya | 🟠 5 bölümden 1 tanesinin ilk taslağı hazır |
+| 10 | Doğu kanadı derslikleri | Asa talimi, savunma, biçim değiştirme, tılsım, şifacılık uygulaması | 🟠 8 bölümden 3 tanesinin ilk taslağı hazır |
+| 11 | İksir derslikleri | Kazan başında ders, damıtma sınavı, malzeme bankosu, simya | 🟠 5 bölümden 2 tanesinin ilk taslağı hazır |
 | 12 | Kulüp odaları | Müzik, koro, tiyatro, portre atölyesi, keşif kulübü, öğrenci gazetesi | 🟠 Dışı var, içi sırada |
 | 13 | Aslan yurdu | Ortak salon, yatakhane, banyo | 🟢 İlk taslağı hazır |
 | 14 | Porsuk yurdu | Ortak salon, yatakhane, banyo | 🟠 Dışı var, içi sırada |
 | 15 | Yılan yurdu | Ortak salon, yatakhane, banyo | 🟠 Dışı var, içi sırada |
 | 16 | Kartal yurdu | Ortak salon, yatakhane, banyo | 🟠 Dışı var, içi sırada |
 | 17 | Okul reviri | Tedavi, yatış, şifacı rolü | 🟠 2 bölümden 1 tanesinin ilk taslağı hazır |
-| 18 | Müdür odası ve yönetim | Müdür, öğrenci işleri, öğretmenler odası | 🟠 Dışı var, içi sırada |
-| 19 | Okul şöminesi | Şömineyle köye ve kente hızlı yolculuk | 🟠 Dışı var, içi sırada |
-| 20 | Mutfak ve kiler | Yemek hazırlığı, mutfak görevleri | 🟠 Dışı var, içi sırada |
+| 18 | Müdür odası ve yönetim | Müdür, öğrenci işleri, öğretmenler odası | 🟢 İlk taslağı hazır |
+| 19 | Okul şöminesi | Şömineyle köye ve kente hızlı yolculuk | 🟢 İlk taslağı hazır |
+| 20 | Mutfak ve kiler | Yemek hazırlığı, mutfak görevleri | 🟢 İlk taslağı hazır |
 | 21 | Baykuş kulesi | Mektup gönderme ve alma | 🟠 Dışı var, içi sırada |
 | 22 | Gözlem kulesi | Gece gökyüzü dersi, manzara | 🟠 Kaba hâli var |
 <!-- /mekanlar -->
@@ -53,17 +53,23 @@ Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçü 
 
 Gölden bakınca şato. Kuleler yükseldi, ön yüze kayalık geldi. Kahverengi kayanın görünümü geçici, üzerinde çalışılıyor.
 
+![Gölden şato, bugünkü hâli](../gorseller/sato-gol.jpg)
+*Gölden şato, bugünkü hâli*
+
 ![Şato havadan, yeni kuleleriyle](../gorseller/sato-havadan.jpg)
 *Şato havadan, yeni kuleleriyle*
+
+![Ön avludan ana cephe](../gorseller/sato-on-cephe.jpg)
+*Ön avludan ana cephe*
+
+![Köy yolundan şato](../gorseller/sato-koyden.jpg)
+*Köy yolundan şato*
 
 ![Büyük salonun dışı](../gorseller/sato-salon-disi.jpg)
 *Büyük salonun dışı*
 
 ![Gece görünüşü (bir önceki tur, yeni kuleler yok)](../gorseller/sato-havadan-gece.jpg)
 *Gece görünüşü (bir önceki tur, yeni kuleler yok)*
-
-![Ön avlu ve ana cephe (bir önceki tur)](../gorseller/sato-avlu.jpg)
-*Ön avlu ve ana cephe (bir önceki tur)*
 
 ![Büyük salon](../gorseller/sato-buyuk-salon.jpg)
 *Büyük salon*

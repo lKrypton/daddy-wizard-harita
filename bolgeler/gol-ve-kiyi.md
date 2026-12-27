@@ -34,8 +34,11 @@ Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçü 
 ![Aynı yer akşam ışığında](../gorseller/gol-kayikhane-aksam.jpg)
 *Aynı yer akşam ışığında*
 
-![Gölün ortasından şato (yeni kulelerden önceki tur)](../gorseller/gol-genel.jpg)
-*Gölün ortasından şato (yeni kulelerden önceki tur)*
+![Gölden kayıkhane ve şatonun kayalığı](../gorseller/sato-kayikhane.jpg)
+*Gölden kayıkhane ve şatonun kayalığı*
+
+![Gölün öbür ucundan](../gorseller/sato-uzak.jpg)
+*Gölün öbür ucundan*
 
 ![Göl kıyısı; suyun rengi bu görüntüde gerçek değil](../gorseller/gol-kiyi.jpg)
 *Göl kıyısı; suyun rengi bu görüntüde gerçek değil*

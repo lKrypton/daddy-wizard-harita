@@ -24,7 +24,7 @@ Halkalı uçuş parkuru havada olduğu için krokide yok.
 | 3 | Üçüncü sera | Tehlikeli bitkiler, ileri sınıf | 🟢 İlk taslağı hazır |
 | 4 | İksir bitkileri bahçesi | İksir malzemesi toplama | 🟢 İlk taslağı hazır |
 | 5 | Alet kulübesi | Bahçe aletleri, görev teslimi | 🟢 İlk taslağı hazır |
-| 6 | Ders çayırı | Açık havada büyü dersi | 🟠 Kuruldu, eşyası eksik |
+| 6 | Ders çayırı | Açık havada büyü dersi | ⚪ Sırada |
 | 7 | Yaratık bakım alanı | Yaratık dersi, besleme | 🟢 İlk taslağı hazır |
 | 8 | Kanatlı yaratık bakım evi | Bakım, tedavi, ahır görevi | 🟢 İlk taslağı hazır |
 | 9 | Süpürge sporu sahası | Yurtlar arası maçlar | 🟢 İlk taslağı hazır |
@@ -66,6 +66,15 @@ Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçü 
 ![Açık düello sahası ve izleyici terası](../gorseller/arazi-duello.jpg)
 *Açık düello sahası ve izleyici terası*
 
+![Düello sahasının girişi](../gorseller/arazi-duello-kapi.jpg)
+*Düello sahasının girişi*
+
+![Aynı giriş gece](../gorseller/arazi-duello-gece.jpg)
+*Aynı giriş gece*
+
+![Düello sahasının içi](../gorseller/arazi-duello-alan.jpg)
+*Düello sahasının içi*
+
 ![Kanatlı yaratık bakım evi](../gorseller/arazi-yaratik.jpg)
 *Kanatlı yaratık bakım evi*
 
@@ -88,7 +97,7 @@ Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçü 
 
 **Şimdi yapılan**
 
-- Bu bölgede şu an çalışma yok; önce şato ve köy bitecek
+- Düello sahası: giriş kapıları, bayraklar, taş zemin ve ışıklar
 
 **Sırada**
 

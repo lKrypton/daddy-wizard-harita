@@ -55,6 +55,12 @@ Ana sokak. Aynı noktadan, aynı bakış.
 
 Meydandan ana sokağa bakış. Evler yükseldi, renklendi ve sokağa yaklaştı.
 
+| Önce | Şimdi |
+|---|---|
+| ![Önce](../gorseller/koy-yukaridan-once.jpg) | ![Şimdi](../gorseller/koy-yukaridan.jpg) |
+
+Köy yukarıdan. Sokak aralarına yeni evler geldi.
+
 ![Köyün ana sokağı, bugünkü hâli](../gorseller/koy-sokak.jpg)
 *Köyün ana sokağı, bugünkü hâli*
 
@@ -73,8 +79,32 @@ Meydandan ana sokağa bakış. Evler yükseldi, renklendi ve sokağa yaklaştı.
 ![Sokak yukarıdan](../gorseller/koy-sokak-havadan.jpg)
 *Sokak yukarıdan*
 
-![Köyün tamamı (yeni sokaktan önceki tur)](../gorseller/koy-havadan.jpg)
-*Köyün tamamı (yeni sokaktan önceki tur)*
+![Köyün yeni sokağı](../gorseller/koy-yan-sokak.jpg)
+*Köyün yeni sokağı*
+
+![Aynı sokağın öbür yanı](../gorseller/koy-yan-sokak-2.jpg)
+*Aynı sokağın öbür yanı*
+
+![Kaşıkçı dükkânının sokağı](../gorseller/koy-yan-sokak-3.jpg)
+*Kaşıkçı dükkânının sokağı*
+
+![Köyün çıkışına inen sokak](../gorseller/koy-yan-sokak-4.jpg)
+*Köyün çıkışına inen sokak*
+
+![Kıvrılan arka sokak](../gorseller/koy-yan-sokak-5.jpg)
+*Kıvrılan arka sokak*
+
+![Meydandaki ağaç](../gorseller/koy-meydan.jpg)
+*Meydandaki ağaç*
+
+![Meydandan çıkan yol](../gorseller/koy-meydan-cikisi.jpg)
+*Meydandan çıkan yol*
+
+![Köyün kenarı](../gorseller/koy-kenar.jpg)
+*Köyün kenarı*
+
+![Köy yukarıdan, bugünkü hâli](../gorseller/koy-yukaridan.jpg)
+*Köy yukarıdan, bugünkü hâli*
 
 ![Köyün gecesi (yeni sokaktan önceki tur)](../gorseller/koy-havadan-gece.jpg)
 *Köyün gecesi (yeni sokaktan önceki tur)*
@@ -106,11 +136,10 @@ Meydandan ana sokağa bakış. Evler yükseldi, renklendi ve sokağa yaklaştı.
 
 **Şimdi yapılan**
 
-- Sokakların görünüşü: önce tek sokak örnek olarak bitiriliyor, beğenilirse bütün köy aynı düzeye çıkacak
+- Ana sokaktaki düzen bütün köye yayılıyor: yan sokaklar, meydan ve köyün kenarı
 
 **Sırada**
 
-- Aynı düzeni diğer sokaklara taşımak
 - Dükkân içlerini gözden geçirmek
 
 ## Fikrini bekliyoruz: buraya ne eklenebilir?
