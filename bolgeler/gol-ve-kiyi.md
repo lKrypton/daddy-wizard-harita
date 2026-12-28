@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-**Dışı:** 🟢 İlk taslak hazır · **İçi:** — · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
+**Dışı:** 🟢 İlk taslak hazır · **İçi:** — · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 28 Aralık 2026
 
 Şatonun hemen altındaki göl. Yeni öğrenciler okula ilk gece kayıkla buradan gelir. Sonrası kayık gezisi, piknik ve kıyı sahneleri için.
 

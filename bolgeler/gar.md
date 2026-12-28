@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-**Dışı:** 🟢 İlk taslak hazır · **İçi:** 🟢 İlk taslak hazır · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
+**Dışı:** 🟢 İlk taslak hazır · **İçi:** 🟢 İlk taslak hazır · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 28 Aralık 2026
 
 Kente giden trenin kalktığı yer. Yeni gelen oyuncu haritaya buradan adım atacak; karşılama ve uğurlama sahneleri için de geniş bir peron var.
 
@@ -45,10 +45,11 @@ Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçüd
 | | | |
 |---|---|---|
 | [![Peron gece](../docs/gorsel/k/gar-gece-peron.webp)](../docs/gorsel/gar-gece-peron.webp)<br>Peron gece | [![Garın önü](../docs/gorsel/k/gar-on.webp)](../docs/gorsel/gar-on.webp)<br>Garın önü | [![Garın önü, akşam](../docs/gorsel/k/gar-aksam.webp)](../docs/gorsel/gar-aksam.webp)<br>Garın önü, akşam |
-| [![Peron ve yaya köprüsü](../docs/gorsel/k/gar-peron.webp)](../docs/gorsel/gar-peron.webp)<br>Peron ve yaya köprüsü | [![Köy garı yukarıdan](../docs/gorsel/k/gar-kus.webp)](../docs/gorsel/gar-kus.webp)<br>Köy garı yukarıdan | [![Peron çatısının altı](../docs/gorsel/k/gar-peron-dogu.webp)](../docs/gorsel/gar-peron-dogu.webp)<br>Peron çatısının altı |
-| [![Yaya köprüsünün merdiveni](../docs/gorsel/k/gar-yaya.webp)](../docs/gorsel/gar-yaya.webp)<br>Yaya köprüsünün merdiveni | [![Garın önü gece](../docs/gorsel/k/gar-gece.webp)](../docs/gorsel/gar-gece.webp)<br>Garın önü gece | [![Bilet holünün ocağı](../docs/gorsel/k/gar-bilet-ocak.webp)](../docs/gorsel/gar-bilet-ocak.webp)<br>Bilet holünün ocağı |
-| [![Ön bahçe ve ana kapı, yukarıdan](../docs/gorsel/k/gar-on-ust.webp)](../docs/gorsel/gar-on-ust.webp)<br>Ön bahçe ve ana kapı, yukarıdan | [![Karşı peron](../docs/gorsel/k/gar-karsi-peron.webp)](../docs/gorsel/gar-karsi-peron.webp)<br>Karşı peron | [![Emanet binası](../docs/gorsel/k/gar-emanet.webp)](../docs/gorsel/gar-emanet.webp)<br>Emanet binası |
-| [![Bilet holü](../docs/gorsel/k/tren-bilet-holu.webp)](../docs/gorsel/tren-bilet-holu.webp)<br>Bilet holü | [![Bekleme masaları](../docs/gorsel/k/gar-bekleme.webp)](../docs/gorsel/gar-bekleme.webp)<br>Bekleme masaları | [![Emanet odasının içi](../docs/gorsel/k/gar-emanet-ic.webp)](../docs/gorsel/gar-emanet-ic.webp)<br>Emanet odasının içi |
+| [![Ön bahçe ve ana kapı, gece](../docs/gorsel/k/gar-kapi-gece.webp)](../docs/gorsel/gar-kapi-gece.webp)<br>Ön bahçe ve ana kapı, gece | [![Peron ve yaya köprüsü](../docs/gorsel/k/gar-peron.webp)](../docs/gorsel/gar-peron.webp)<br>Peron ve yaya köprüsü | [![Köy garı yukarıdan](../docs/gorsel/k/gar-kus.webp)](../docs/gorsel/gar-kus.webp)<br>Köy garı yukarıdan |
+| [![Peron çatısının altı](../docs/gorsel/k/gar-peron-dogu.webp)](../docs/gorsel/gar-peron-dogu.webp)<br>Peron çatısının altı | [![Yaya köprüsünün merdiveni](../docs/gorsel/k/gar-yaya.webp)](../docs/gorsel/gar-yaya.webp)<br>Yaya köprüsünün merdiveni | [![Garın önü gece](../docs/gorsel/k/gar-gece.webp)](../docs/gorsel/gar-gece.webp)<br>Garın önü gece |
+| [![Bilet holünün ocağı](../docs/gorsel/k/gar-bilet-ocak.webp)](../docs/gorsel/gar-bilet-ocak.webp)<br>Bilet holünün ocağı | [![Ön bahçe ve ana kapı, yukarıdan](../docs/gorsel/k/gar-on-ust.webp)](../docs/gorsel/gar-on-ust.webp)<br>Ön bahçe ve ana kapı, yukarıdan | [![Karşı peron](../docs/gorsel/k/gar-karsi-peron.webp)](../docs/gorsel/gar-karsi-peron.webp)<br>Karşı peron |
+| [![Emanet binası](../docs/gorsel/k/gar-emanet.webp)](../docs/gorsel/gar-emanet.webp)<br>Emanet binası | [![Bilet holü](../docs/gorsel/k/tren-bilet-holu.webp)](../docs/gorsel/tren-bilet-holu.webp)<br>Bilet holü | [![Bekleme masaları](../docs/gorsel/k/gar-bekleme.webp)](../docs/gorsel/gar-bekleme.webp)<br>Bekleme masaları |
+| [![Emanet odasının içi](../docs/gorsel/k/gar-emanet-ic.webp)](../docs/gorsel/gar-emanet-ic.webp)<br>Emanet odasının içi |  |  |
 
 ### Önceki hâller
 

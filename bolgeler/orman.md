@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-**Dışı:** 🟢 İlk taslak hazır · **İçi:** 🟢 İlk taslak hazır · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
+**Dışı:** 🟢 İlk taslak hazır · **İçi:** 🟢 İlk taslak hazır · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 28 Aralık 2026
 
 Okulun kuzeyindeki sık orman ve dağın kapısı. İz sürme dersi, bekçi görevleri ve gece gezileri için. Ormanda krokide göstermediğimiz yerler de var; onları oyunda keşfetmek gerekecek.
 

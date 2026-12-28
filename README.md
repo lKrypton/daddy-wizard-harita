@@ -5,7 +5,7 @@
 Sıfırdan bir büyücülük okulu haritası yapıyoruz: göl kıyısında bir şato, yakınında bir köy, orman, düello arenası ve stadyum, trenle gidilen bir kent ve denizin ortasında bir hapishane adası. Bu sayfa haritanın **bugünkü** durumunu gösterir. Amaç basit: neyin nerede olacağını gör, eksik gördüğünü söyle.
 
 <!-- tarih -->
-**Son güncelleme:** 27 Aralık 2026
+**Son güncelleme:** 28 Aralık 2026
 <!-- /tarih -->
 
 > **Bilmen gereken:** Buradaki bütün kareler **taslak görüntüdür**. Oyun içindeki ilk test 27 Aralık gecesi başlıyor; hiçbir bölge oyunda onaylanmadı. Fikir vermek için en iyi zaman şimdi.

@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-**Dışı:** 🟢 İlk taslak hazır · **İçi:** — · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
+**Dışı:** 🟢 İlk taslak hazır · **İçi:** — · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 28 Aralık 2026
 
 Yarısı yıkık taş duvarların çevirdiği düello halkası. Dersler, izleyicili maçlar ve yurtlar arası turnuva burada yapılacak.
 

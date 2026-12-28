@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-**Dışı:** 🟢 İlk taslak hazır · **İçi:** ⚪ Sırada · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
+**Dışı:** 🟢 İlk taslak hazır · **İçi:** ⚪ Sırada · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 28 Aralık 2026
 
 Trenle gidilen büyük kent. Büyücülerin çarşısı, bankası, bakanlığı ve hastanesi; öbür yanda gar önü, pazar ve liman. Yetişkin karakterlerin işi ve evi daha çok burada olacak.
 

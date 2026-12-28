@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-**Dışı:** 🟢 İlk taslak hazır · **İçi:** ⏸️ Bir kısmı hazır · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
+**Dışı:** 🟢 İlk taslak hazır · **İçi:** ⏸️ Bir kısmı hazır · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 28 Aralık 2026
 
 Haritanın kalbi. Öğrenciler burada yatar, ders görür, yemek yer, yurdu için yarışır. Dört yurt var: Aslan, Porsuk, Yılan ve Kartal.
 
@@ -78,7 +78,7 @@ Bunlar taslak görüntüdür, oyunun içinden değil. Kırmızı figür ölçüd
 
 | | | |
 |---|---|---|
-| [![Gölün ortasından şato](../docs/gorsel/k/sato-gol-genis.webp)](../docs/gorsel/sato-gol-genis.webp)<br>Gölün ortasından şato | [![Göl kıyısından şato, bulutlu hava](../docs/gorsel/k/sato-uzak-siluet.webp)](../docs/gorsel/sato-uzak-siluet.webp)<br>Göl kıyısından şato, bulutlu hava | [![Kayıktan şatoya bakış](../docs/gorsel/k/sato-golden.webp)](../docs/gorsel/sato-golden.webp)<br>Kayıktan şatoya bakış |
+| [![Gölün ortasından şato](../docs/gorsel/k/sato-gol-genis.webp)](../docs/gorsel/sato-gol-genis.webp)<br>Gölün ortasından şato | [![Göl kıyısından şato, akşam](../docs/gorsel/k/sato-uzak-siluet.webp)](../docs/gorsel/sato-uzak-siluet.webp)<br>Göl kıyısından şato, akşam | [![Kayıktan şatoya bakış](../docs/gorsel/k/sato-golden.webp)](../docs/gorsel/sato-golden.webp)<br>Kayıktan şatoya bakış |
 | [![Ön avlu ve ana kapı](../docs/gorsel/k/sato-avlu.webp)](../docs/gorsel/sato-avlu.webp)<br>Ön avlu ve ana kapı | [![Büyük salon](../docs/gorsel/k/sato-buyuk-salon.webp)](../docs/gorsel/sato-buyuk-salon.webp)<br>Büyük salon | [![Şato havadan](../docs/gorsel/k/sato-hava.webp)](../docs/gorsel/sato-hava.webp)<br>Şato havadan |
 | [![Kuzey avlusu ve kapısı](../docs/gorsel/k/sato-kuzey-avlu.webp)](../docs/gorsel/sato-kuzey-avlu.webp)<br>Kuzey avlusu ve kapısı | [![İksir dersliğinde kazan ve çalışma masası](../docs/gorsel/k/sato-iksir-masa.webp)](../docs/gorsel/sato-iksir-masa.webp)<br>İksir dersliğinde kazan ve çalışma masası | [![Kütüphanenin üst katı](../docs/gorsel/k/sato-kutuphane-ust.webp)](../docs/gorsel/sato-kutuphane-ust.webp)<br>Kütüphanenin üst katı |
 | [![Köy yolundan şato](../docs/gorsel/k/sato-koy-yonu.webp)](../docs/gorsel/sato-koy-yonu.webp)<br>Köy yolundan şato | [![Şatonun doğu yüzü, havadan](../docs/gorsel/k/sato-dogu.webp)](../docs/gorsel/sato-dogu.webp)<br>Şatonun doğu yüzü, havadan | [![Göl kıyısından şato, açık hava](../docs/gorsel/k/sato-uzak-gunduz.webp)](../docs/gorsel/sato-uzak-gunduz.webp)<br>Göl kıyısından şato, açık hava |

@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-**Dışı:** 🟢 İlk taslak hazır · **İçi:** ⚪ Sırada · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
+**Dışı:** 🟢 İlk taslak hazır · **İçi:** ⚪ Sırada · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 28 Aralık 2026
 
 Denizin ortasında, surla çevrili hapishane. Kayıkla gidilir. Tutuklu, görevli ve ziyaretçi rollerinin yeri.
 

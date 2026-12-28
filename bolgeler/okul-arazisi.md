@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-**Dışı:** 🟢 İlk taslak hazır · **İçi:** 🟢 İlk taslak hazır · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 27 Aralık 2026
+**Dışı:** 🟢 İlk taslak hazır · **İçi:** 🟢 İlk taslak hazır · **Oyunda onaylandı mı:** henüz hayır · Son güncelleme: 28 Aralık 2026
 
 Şatonun çevresindeki açık alanlar: seralar, yaratık bakım alanı, köprüler, değirmen ve köye inen yol. Açık hava derslerinin yeri.
 
